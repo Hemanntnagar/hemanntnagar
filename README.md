@@ -14,9 +14,7 @@
   <a href="https://x.com/hemanntnagar">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
-  <a href="https://ominiflow.com">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
+ 
 </p>
 
 <p align="center">
