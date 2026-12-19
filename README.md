@@ -69,8 +69,8 @@ AI-assisted event planning for budgets, vendors, guests, invitations, and team r
 ---
 
 ## Open Source
-
-- Contributed to GSoC organizations **SageMath** and **Learning Unlimited**
+ 
+- Contributed to GSoC organizations **SageMath** and **Learning Unlimited** and others
 - Interested in impactful open-source infrastructure, education tooling, and developer platforms
 - Always open to collaborating on useful, well-scoped problems
 
