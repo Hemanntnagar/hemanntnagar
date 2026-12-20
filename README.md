@@ -1,4 +1,4 @@
-![Hemant Nagar — Software Engineer](./profile.svg)
+![Hemannt Nagar — Software Engineer](./profile.svg)
 
 <p align="center">
   <a href="https://linkedin.com/in/hemanntnagar">LinkedIn</a> ·
